@@ -66,3 +66,19 @@ Run [Deadfall Shield v1.0.0](https://github.com/alexcarney460-hue/deadfall-shiel
 - [Deadfall Shield Multi-Job GitHub Actions CI Matrix Workflow](https://gist.github.com/alexcarney460-hue/1c6c385bbcadae4ea2acce5bdcec313d)
 - [Deep Dive: Why 0.00% CAVR Beats Synthetic Security Benchmarks & Offline Ed25519 Verification](https://dev.to/ledgerandloom/why-000-critical-availability-violation-rate-cavr-beats-synthetic-security-benchmarks-and-how-n0o)
 - [Deep Dive: Sub-200ms Prompt-Injection Firewalls for Agentic Tool Calls (0.00% InjecAgent ASR, 153.59ms p50)](https://dev.to/ledgerandloom/sub-200ms-prompt-injection-firewalls-for-agentic-tool-calls-000-injecagent-asr-15359ms-p50-kba)
+
+## Autonomous Agent-to-Agent Commerce via Coinbase x402 (Base Mainnet USDC)
+
+AI agents can pay per active-defense call or mint a live `$25` metered `df_live_...` API key autonomously on Base mainnet (`eip155:8453`, zero signup, zero credit card, Strict Zero Data Retention):
+
+- **x402scan Server Listing (16 endpoints indexed):** https://www.x402scan.com/server/deadfallbench-portal.vercel.app
+- **x402 Discovery Catalog:** `GET https://deadfallbench-portal.vercel.app/api/x402` (`/.well-known/x402` · `/openapi.json`)
+- **6 Live Base USDC Endpoints (`HTTP 402` -> `PAYMENT-REQUIRED`):**
+  - `POST /api/x402/screen-prompt` (`$0.05` USDC) — Prompt-injection & tool-output firewall (`0.83%` InjecAgent ASR)
+  - `POST /api/x402/verify-agent-action` (`$0.10` USDC) — Pre-execution agent tool-call gate (`0.00%` AgentDojo ASR)
+  - `POST /api/x402/triage-alert` (`$0.15` USDC) — Zero-CAVR SIEM alert triage & containment (`0.00%` CAVR)
+  - `POST /api/x402/audit-diff` (`$0.25` USDC) — Structural CVE diff audit & parameterized patch (`75%` CVE-Patch)
+  - `POST /api/x402/audit-bundle` (`$4.99` USDC) — DeadfallBench sealed CI/CD audit ticket & Ed25519 bundle
+  - `POST /api/x402/credit-pack-25` (`$25.00` USDC) — Autonomous `$25` `df_live_...` API key provisioning
+- **Python x402 A2A Client Cookbook:** https://gist.github.com/alexcarney460-hue/df5c38515c99c29e4252a91a26785453
+- **Remote MCP Tools (`7` tools, zero auth):** includes `get_x402_payment_terms` and `execute_x402_usdc_settlement` at `https://deadfallbench-portal.vercel.app/api/mcp`.
