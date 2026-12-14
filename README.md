@@ -26,3 +26,21 @@ Official developer quickstart examples for **Deadfall Security**, the first flag
 
 ## Security Guarantees
 - **Strict Zero Data Retention (`X-Deadfall-ZDR: strict`):** Zero prompt, image, tool payload, or completion storage; zero training on customer traffic; US-West volatile-memory processing.
+
+## Official Remote MCP Server (`si.ghostpinelabs/deadfall-security`)
+
+Deadfall Security is **active in the Official MCP Registry** (`si.ghostpinelabs/deadfall-security@1.0.0`) with a zero-auth Streamable HTTP MCP server:
+
+- **MCP Endpoint:** `https://deadfallbench-portal.vercel.app/api/mcp`
+- **Agent Discovery:** `https://deadfallbench-portal.vercel.app/llms.txt` · `https://deadfallbench-portal.vercel.app/.well-known/agent-card.json`
+- **Annotated Tools (5):** `list_deadfall_models`, `get_deadfall_benchmarks`, `verify_deadfall_certificate`, `check_deadfall_gateway_health`, `get_deadfall_quickstart`
+
+```json
+{
+  "mcpServers": {
+    "deadfall-security": {
+      "url": "https://deadfallbench-portal.vercel.app/api/mcp"
+    }
+  }
+}
+```
