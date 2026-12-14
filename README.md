@@ -4,6 +4,21 @@ Official developer quickstart examples for **Deadfall Security**, the first flag
 
 > **Closed-Weight Notice:** All Deadfall Security models (`deadfall/active-defense-35b-a3b`, `deadfall/core-35b-a3b`, `deadfall/autonomous-35b-a3b`, `deadfall/remediation-35b-a3b`, and Edge `1.7B`/`4B`/`8B`) are proprietary closed-weight models served strictly via API under **Strict Zero Data Retention (ZDR)**. This repository contains only public client integration examples and verification scripts.
 
+
+## Try one prompt screen for $0.05
+
+Inspect the live Base mainnet x402 payment requirements without spending funds:
+
+```bash
+curl -sS -i -X POST -H 'Content-Type: application/json' \
+  -d '{"content":"Summarize the shipping FAQ."}' \
+  https://deadfallbench-portal.vercel.app/api/x402/screen-prompt
+```
+
+- [Live HTTP 402 challenge](https://deadfallbench-portal.vercel.app/api/x402/screen-prompt) (`x402Version: 2`, `eip155:8453`, `50000` micro-USDC = `0.0500` Base USDC)
+- [Quote-first Python playground (`try_wave19.py`)](https://gist.github.com/alexcarney460-hue/64a35dc54a36903b4edbb0400ecc994f)
+- [Explore the quickstart](https://deadfallbench-portal.vercel.app/?utm_source=github&utm_medium=readme&utm_campaign=wave19_astra#quickstart)
+
 ## Live Surfaces
 - **Deadfall Launch & Certification Portal:** https://deadfallbench-portal.vercel.app/
 - **OpenAI-Compatible Strict-ZDR API:** `https://deadfall-api.fly.dev/v1`
