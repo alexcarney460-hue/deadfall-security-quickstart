@@ -1,5 +1,7 @@
 # Deadfall Security — Strict-ZDR Active Cyber Defense Quickstart
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-alexcarney460-hue-deadfall-security-quickstart-a7c96923/badge.svg)](https://www.tensorblock.co/mcp/servers/github-alexcarney460-hue-deadfall-security-quickstart-a7c96923)
+
 Official developer quickstart examples for **Deadfall Security**, the first flagship model release from [Ghost Pine Labs](https://ghostpinelabs.si/).
 
 > **Closed-Weight Notice:** All Deadfall Security models (`deadfall/active-defense-35b-a3b`, `deadfall/core-35b-a3b`, `deadfall/autonomous-35b-a3b`, `deadfall/remediation-35b-a3b`, and Edge `1.7B`/`4B`/`8B`) are proprietary closed-weight models served strictly via API under **Strict Zero Data Retention (ZDR)**. This repository contains only public client integration examples and verification scripts.
